@@ -1,0 +1,7 @@
+contact_links:
+  - name: SendMQ documentation
+    url: https://sendmq.com/docs
+    about: Find installation and API guidance.
+  - name: Report a vulnerability privately
+    url: https://github.com/sendmq/.github/security/advisories/new
+    about: Use private reporting for security issues.
